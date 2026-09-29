@@ -1,0 +1,336 @@
+{
+  "builtAt": "2026-01-15T00:00:00Z",
+  "matureDays": 120,
+  "platforms": {
+    "youtube": {
+      "corpus": {
+        "ours": 14,
+        "rivals": 5
+      },
+      "reachBasis": "median views, mature items only (at least 120 days old at build): 12 of 14",
+      "medianViews": 8403,
+      "monthlyMedian": {
+        "2025-01": 18456,
+        "2025-02": 6152,
+        "2025-03": 6752,
+        "2025-04": 26342,
+        "2025-05": 4124,
+        "2025-06": 4186,
+        "2025-07": 9485,
+        "2025-08": 3400,
+        "2025-09": 11797
+      },
+      "hourMedian": {
+        "11": 4983,
+        "12": 17262,
+        "13": 3400,
+        "14": 11767,
+        "16": 10641,
+        "17": 1736,
+        "22": 4124,
+        "23": 13485,
+        "00": 26342,
+        "02": 4186
+      },
+      "dowMedian": {
+        "fri": 4186,
+        "mon": 18456,
+        "sat": 9485,
+        "tue": 4124,
+        "wed": 7321
+      },
+      "topicShareByQuarter": {
+        "2025-Q1": {
+          "السكر": 33,
+          "الصيام": 33,
+          "الضغط": 33
+        },
+        "2025-Q2": {
+          "السكر": 33,
+          "الصيام": 33,
+          "الضغط": 33
+        },
+        "2025-Q3": {
+          "السكر": 33,
+          "الصيام": 33,
+          "الضغط": 33
+        },
+        "2025-Q4": {
+          "السكر": 50,
+          "الصيام": 50
+        }
+      },
+      "hashtags": [
+        {
+          "tag": "رمضان",
+          "items": 1,
+          "medianViews": 11767
+        },
+        {
+          "tag": "سكر",
+          "items": 2,
+          "medianViews": 11525
+        },
+        {
+          "tag": "صحة",
+          "items": 6,
+          "medianViews": 10641
+        },
+        {
+          "tag": "نصائح",
+          "items": 4,
+          "medianViews": 10641
+        },
+        {
+          "tag": "رجيم",
+          "items": 3,
+          "medianViews": 7321
+        },
+        {
+          "tag": "تغذية",
+          "items": 8,
+          "medianViews": 4585
+        }
+      ]
+    },
+    "tiktok": {
+      "corpus": {
+        "ours": 14,
+        "rivals": 5
+      },
+      "reachBasis": "median views, mature items only (at least 120 days old at build): 12 of 14",
+      "medianViews": 17034,
+      "monthlyMedian": {
+        "2025-01": 1807,
+        "2025-02": 15337,
+        "2025-03": 10664,
+        "2025-04": 22101,
+        "2025-05": 25159,
+        "2025-06": 11657,
+        "2025-07": 23163,
+        "2025-08": 31465,
+        "2025-09": 17003
+      },
+      "hourMedian": {
+        "10": 6250,
+        "12": 10664,
+        "14": 16914,
+        "17": 15337,
+        "18": 25942,
+        "22": 23163,
+        "00": 27288,
+        "02": 20720,
+        "08": 1807
+      },
+      "dowMedian": {
+        "fri": 6250,
+        "mon": 16914,
+        "sat": 13864,
+        "sun": 23163,
+        "thu": 17003,
+        "tue": 27288,
+        "wed": 25942
+      },
+      "topicShareByQuarter": {
+        "2025-Q2": {
+          "الصيام": 33,
+          "الضغط": 33,
+          "السكر": 33
+        },
+        "2025-Q3": {
+          "الصيام": 33,
+          "الضغط": 33,
+          "السكر": 33
+        },
+        "2025-Q4": {
+          "الصيام": 50,
+          "الضغط": 50
+        },
+        "2025-Q1": {
+          "السكر": 33,
+          "الصيام": 33,
+          "الضغط": 33
+        }
+      },
+      "hashtags": [
+        {
+          "tag": "نصائح",
+          "items": 2,
+          "medianViews": 20114
+        },
+        {
+          "tag": "تغذية",
+          "items": 4,
+          "medianViews": 19857
+        },
+        {
+          "tag": "سكر",
+          "items": 3,
+          "medianViews": 17064
+        },
+        {
+          "tag": "رمضان",
+          "items": 3,
+          "medianViews": 17003
+        },
+        {
+          "tag": "رجيم",
+          "items": 5,
+          "medianViews": 17003
+        },
+        {
+          "tag": "صحة",
+          "items": 5,
+          "medianViews": 16914
+        }
+      ],
+      "saveRateQuintiles": [
+        {
+          "quintile": 1,
+          "items": 3,
+          "medianViews": 24376
+        },
+        {
+          "quintile": 2,
+          "items": 3,
+          "medianViews": 23094
+        },
+        {
+          "quintile": 3,
+          "items": 3,
+          "medianViews": 6250
+        },
+        {
+          "quintile": 4,
+          "items": 3,
+          "medianViews": 15337
+        },
+        {
+          "quintile": 5,
+          "items": 2,
+          "medianViews": 28704
+        }
+      ],
+      "durationBands": [
+        {
+          "band": "<30s",
+          "items": 4,
+          "medianViews": 13001
+        },
+        {
+          "band": "30-45s",
+          "items": 8,
+          "medianViews": 20720
+        },
+        {
+          "band": "45s+",
+          "items": 2,
+          "medianViews": 20049
+        }
+      ],
+      "audio": {
+        "note": "not computed in the demo data"
+      },
+      "replyFormat": {
+        "note": "not computed in the demo data"
+      }
+    },
+    "facebook": {
+      "corpus": {
+        "ours": 6,
+        "rivals": 0
+      },
+      "reachBasis": "median views, mature items only (at least 120 days old at build): 3 of 6",
+      "medianViews": 9418,
+      "monthlyMedian": {
+        "2025-01": 11241,
+        "2025-07": 3581,
+        "2025-08": 9418
+      },
+      "hourMedian": {
+        "10": 11241,
+        "21": 9418,
+        "01": 3581
+      },
+      "dowMedian": {
+        "tue": 3581,
+        "wed": 10330
+      },
+      "topicShareByQuarter": {
+        "2025-Q3": {
+          "الضغط": 33,
+          "السكر": 33,
+          "الصيام": 33
+        },
+        "2025-Q4": {
+          "الضغط": 50,
+          "السكر": 50
+        },
+        "2025-Q1": {
+          "الصيام": 100
+        }
+      },
+      "hashtags": [
+        {
+          "tag": "تغذية",
+          "items": 1,
+          "medianViews": 11241
+        },
+        {
+          "tag": "نصائح",
+          "items": 3,
+          "medianViews": 9418
+        },
+        {
+          "tag": "رجيم",
+          "items": 1,
+          "medianViews": 9418
+        },
+        {
+          "tag": "صحة",
+          "items": 1,
+          "medianViews": 3581
+        }
+      ]
+    },
+    "instagram": {
+      "corpus": {
+        "ours": 4,
+        "rivals": 0
+      },
+      "reachBasis": "median views, mature items only (at least 120 days old at build): 1 of 4",
+      "medianViews": 14126,
+      "monthlyMedian": {
+        "2025-09": 14126
+      },
+      "hourMedian": {
+        "03": 14126
+      },
+      "dowMedian": {
+        "tue": 14126
+      },
+      "topicShareByQuarter": {
+        "2025-Q3": {
+          "الضغط": 100
+        },
+        "2025-Q4": {
+          "السكر": 33,
+          "الصيام": 33,
+          "الضغط": 33
+        }
+      },
+      "hashtags": [
+        {
+          "tag": "نصائح",
+          "items": 1,
+          "medianViews": 14126
+        },
+        {
+          "tag": "سكر",
+          "items": 1,
+          "medianViews": 14126
+        }
+      ]
+    }
+  }
+}

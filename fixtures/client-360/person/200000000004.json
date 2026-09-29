@@ -1,0 +1,63 @@
+{
+  "key": "200000000004",
+  "name": "شخص تجريبي 10",
+  "country": "EG",
+  "gender": "ذكر",
+  "resolution": "wa-lead",
+  "arc": "new",
+  "lifecycle": "عميل محتمل",
+  "tags": [
+    "سكر"
+  ],
+  "consultingCount": 0,
+  "attByType": {},
+  "counts": {
+    "events": 2,
+    "recordings": 0,
+    "complaints": 0,
+    "payments": 0,
+    "sessions": 0,
+    "chatOut": 0,
+    "chatIn": 0
+  },
+  "desk": {
+    "unread": 0,
+    "openThreads": 0,
+    "aiActive": false,
+    "readyForSupport": false,
+    "owners": [
+      "الفريق أ"
+    ]
+  },
+  "milestones": {
+    "firstContact": "2025-03-04T10:00:00.000Z",
+    "firstPayment": null,
+    "firstSession": null
+  },
+  "consultings": [],
+  "events": [
+    {
+      "kind": "dm",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-04T10:00:00.000Z",
+      "source": "whatsapp",
+      "ref": "00000000000000000000a385",
+      "payload": {
+        "text": "أنا عندي سكر ومش عارف أبدأ منين"
+      }
+    },
+    {
+      "kind": "dm",
+      "direction": "out",
+      "actorRole": "support",
+      "ts": "2025-03-04T11:00:00.000Z",
+      "source": "whatsapp",
+      "ref": "00000000000000000000a386",
+      "payload": {
+        "text": "أهلاً بحضرتك، هنرشحلك أنسب باقة"
+      }
+    }
+  ],
+  "attachments": []
+}

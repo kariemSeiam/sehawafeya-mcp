@@ -1,0 +1,172 @@
+{
+  "updatedAt": "2026-01-15T00:00:00Z",
+  "depthLadder": [
+    {
+      "d": 0,
+      "key": "none",
+      "label": "nothing known"
+    },
+    {
+      "d": 1,
+      "key": "inventory",
+      "label": "the post exists"
+    },
+    {
+      "d": 2,
+      "key": "aggregate",
+      "label": "title + aggregate metrics"
+    },
+    {
+      "d": 3,
+      "key": "detail",
+      "label": "per-post detail (saves, topics)"
+    },
+    {
+      "d": 4,
+      "key": "transcript",
+      "label": "what was said in the post"
+    },
+    {
+      "d": 5,
+      "key": "comments",
+      "label": "what the audience wrote back"
+    },
+    {
+      "d": 6,
+      "key": "audience",
+      "label": "who the audience is"
+    }
+  ],
+  "resolutionLadder": [
+    {
+      "r": 0,
+      "key": "R0",
+      "label": "one reading ever seen — a point, not a curve"
+    },
+    {
+      "r": 1,
+      "key": "R1",
+      "label": "two or more distinct readings — a step series is honest"
+    }
+  ],
+  "gates": {
+    "G1": "needs a logged-in platform session",
+    "api-key": "needs an analytics API key on the account"
+  },
+  "value": {
+    "tiktok.comments": 5,
+    "youtube.comments": 3,
+    "tiktok.demographics": 3,
+    "youtube.demographics": 2,
+    "facebook.demographics": 2
+  },
+  "brand": {
+    "youtube": {
+      "handle": "demo_practice",
+      "posts": {
+        "status": "on-disk"
+      },
+      "transcripts": {
+        "status": "on-disk"
+      },
+      "comments": {
+        "status": "harvestable"
+      },
+      "demographics": {
+        "status": "blocked",
+        "gate": "api-key"
+      }
+    },
+    "tiktok": {
+      "handle": "demo_practice",
+      "posts": {
+        "status": "on-disk"
+      },
+      "comments": {
+        "status": "blocked",
+        "gate": "G1",
+        "note": "needs a session"
+      },
+      "demographics": {
+        "status": "blocked",
+        "gate": "api-key"
+      }
+    },
+    "facebook": {
+      "handle": "demo_practice",
+      "posts": {
+        "status": "on-disk"
+      },
+      "demographics": {
+        "status": "blocked",
+        "gate": "api-key"
+      }
+    },
+    "instagram": {
+      "handle": "demo_practice",
+      "posts": {
+        "status": "on-disk"
+      },
+      "demographics": {
+        "status": "blocked",
+        "gate": "api-key"
+      }
+    }
+  },
+  "competitors": {
+    "_note": "rival slots reuse the brand adapters with a different handle",
+    "resolved": [
+      "rival-a"
+    ],
+    "unresolved": []
+  },
+  "measured": {
+    "youtube": {
+      "depth": 4,
+      "reached": "transcripts",
+      "next": "comments",
+      "evidence": {
+        "items": 14,
+        "transcripts": 14
+      },
+      "resolution": 1,
+      "key": "R1",
+      "observationRuns": 2
+    },
+    "tiktok": {
+      "depth": 3,
+      "reached": "per-post saves",
+      "next": "comments",
+      "evidence": {
+        "items": 14,
+        "withSaves": 14
+      },
+      "resolution": 0,
+      "key": "R0",
+      "observationRuns": 1
+    },
+    "facebook": {
+      "depth": 2,
+      "reached": "aggregate metrics",
+      "next": "demographics",
+      "evidence": {
+        "items": 6
+      },
+      "resolution": 0,
+      "key": "R0",
+      "observationRuns": 1
+    },
+    "instagram": {
+      "depth": 2,
+      "reached": "aggregate metrics",
+      "next": "demographics",
+      "evidence": {
+        "items": 4
+      },
+      "resolution": 0,
+      "key": "R0",
+      "observationRuns": 1
+    }
+  },
+  "refresh": "Re-run your harvest, rebuild items.jsonl / stats.json / findings.json, and replace the files in the data directory. See README › Bring your own data."
+}

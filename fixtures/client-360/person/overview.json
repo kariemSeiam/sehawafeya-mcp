@@ -1,0 +1,32 @@
+{
+  "builtAt": "2026-01-15T00:00:00Z",
+  "bands": {
+    "waiting": {
+      "awaitingSupport": 3,
+      "withUnreadMessages": 4,
+      "openThreadsWithoutOwner": 3
+    },
+    "people": {
+      "total": 12,
+      "byCountry": {
+        "EG": 5,
+        "SA": 4,
+        "AE": 2,
+        "MA": 1
+      },
+      "returning": 5,
+      "new": 7
+    },
+    "delivered": {
+      "paid": 9,
+      "paidAndSeen": 5,
+      "paidNeverSeen": 4,
+      "sessionsWithRecording": 2
+    },
+    "cannotSay": [
+      "Clinical outcomes: the data records contact, payment and delivery, not health results.",
+      "Why someone did not return: silence is recorded, its cause is not.",
+      "Anything that happened on a channel with no export (calls, walk-ins)."
+    ]
+  }
+}

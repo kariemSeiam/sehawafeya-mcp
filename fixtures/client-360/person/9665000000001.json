@@ -1,0 +1,133 @@
+{
+  "key": "9665000000001",
+  "name": "شخص تجريبي 04",
+  "country": "SA",
+  "gender": "ذكر",
+  "resolution": "bridged",
+  "arc": "returning",
+  "lifecycle": "مستمر",
+  "tags": [
+    "سكر",
+    "ضغط"
+  ],
+  "consultingCount": 1,
+  "attByType": {
+    "pdf": 1
+  },
+  "counts": {
+    "events": 6,
+    "recordings": 0,
+    "complaints": 0,
+    "payments": 1,
+    "sessions": 1,
+    "chatOut": 1,
+    "chatIn": 1
+  },
+  "desk": {
+    "unread": 0,
+    "openThreads": 0,
+    "aiActive": false,
+    "readyForSupport": false,
+    "owners": [
+      "الفريق أ"
+    ]
+  },
+  "milestones": {
+    "firstContact": "2025-03-01T09:00:00.000Z",
+    "firstPayment": "2025-03-01T11:00:00.000Z",
+    "firstSession": "2025-03-05T14:00:00.000Z"
+  },
+  "consultings": [
+    {
+      "id": "c-004",
+      "messages": 2,
+      "sessions": 1,
+      "recordings": 0
+    }
+  ],
+  "events": [
+    {
+      "kind": "account_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-01T09:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000412d",
+      "payload": {
+        "via": "app"
+      }
+    },
+    {
+      "kind": "payment",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-01T11:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000412e",
+      "payload": {
+        "amount": 350,
+        "currency": "SAR",
+        "status": "paid",
+        "package": "باقة شهرية"
+      }
+    },
+    {
+      "kind": "consulting_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-01T12:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000412f",
+      "payload": {
+        "consultingId": "c-004"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-02T10:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000004130",
+      "payload": {
+        "text": "دي نتيجة التحاليل بصيغة PDF",
+        "att": {
+          "key": "demo/att-002.pdf",
+          "displayType": "pdf",
+          "fileType": "pdf"
+        }
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "out",
+      "actorRole": "doctor",
+      "ts": "2025-03-02T12:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000004131",
+      "payload": {
+        "text": "وصلني التقرير، هراجعه وأرد عليك"
+      }
+    },
+    {
+      "kind": "session",
+      "direction": "out",
+      "actorRole": "doctor",
+      "ts": "2025-03-05T14:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000004132",
+      "payload": {
+        "minutes": 30,
+        "status": "done"
+      }
+    }
+  ],
+  "attachments": [
+    {
+      "ref": "000000000000000000004130",
+      "key": "demo/att-002.pdf",
+      "displayType": "pdf",
+      "fileType": "pdf"
+    }
+  ]
+}

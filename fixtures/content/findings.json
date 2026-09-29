@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2026-01-15T00:00:00Z",
+  "findings": [
+    {
+      "id": "f1",
+      "ar": "الوسم الأعلى وصولاً على تيك توك",
+      "en": "Top hashtag by median views on TikTok",
+      "value": "#نصائح — 20114",
+      "basis": "mature items only, 2 posts use it",
+      "doc": "demo data"
+    },
+    {
+      "id": "f2",
+      "ar": "أعلى شريحة حفظ من حيث الوصول",
+      "en": "Save-rate quintile with the highest median views",
+      "value": "Q5 — 28704",
+      "basis": "2 posts in the quintile",
+      "doc": "demo data"
+    },
+    {
+      "id": "f3",
+      "ar": "الوسيط العام للمشاهدات على يوتيوب",
+      "en": "Overall YouTube median views",
+      "value": "8403",
+      "basis": "median views, mature items only (at least 120 days old at build): 12 of 14",
+      "doc": "demo data"
+    }
+  ]
+}

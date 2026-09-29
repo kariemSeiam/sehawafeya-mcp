@@ -1,0 +1,10 @@
+{"kind":"account_created","direction":"in","actorRole":"system","ts":"2025-03-01T09:00:00.000Z","source":"app","ref":"000000000000000000001001","payload":{"via":"app"}}
+{"kind":"intake","direction":"in","actorRole":"patient","ts":"2025-03-01T10:00:00.000Z","source":"app","ref":"000000000000000000001002","payload":{"q":"الهدف من الاستشارة","a":"ضبط السكر التراكمي"}}
+{"kind":"dm","direction":"in","actorRole":"patient","ts":"2025-03-02T11:00:00.000Z","source":"whatsapp","ref":"000000000000000000001003","payload":{"text":"السلام عليكم، عايزة أعرف تفاصيل الاشتراك"}}
+{"kind":"dm","direction":"out","actorRole":"support","ts":"2025-03-02T12:00:00.000Z","source":"whatsapp","ref":"000000000000000000001004","payload":{"text":"أهلاً بحضرتك، الباقة الشهرية فيها استشارتين ومتابعة يومية"}}
+{"kind":"payment","direction":"in","actorRole":"system","ts":"2025-03-03T09:00:00.000Z","source":"app","ref":"000000000000000000001005","payload":{"amount":1200,"currency":"EGP","status":"paid","package":"باقة شهرية"}}
+{"kind":"consulting_created","direction":"in","actorRole":"system","ts":"2025-03-03T10:00:00.000Z","source":"app","ref":"000000000000000000001006","payload":{"consultingId":"c-001"}}
+{"kind":"chat","direction":"in","actorRole":"patient","ts":"2025-03-04T11:00:00.000Z","source":"app","ref":"000000000000000000001007","payload":{"text":"دي نتيجة التحليل الأخير","att":{"key":"demo/att-001.png","displayType":"image","fileType":"png"}}}
+{"kind":"chat","direction":"out","actorRole":"doctor","ts":"2025-03-04T13:00:00.000Z","source":"app","ref":"000000000000000000001008","payload":{"text":"تمام، هنبدأ بتنظيم مواعيد الأكل وتقليل السكريات"}}
+{"kind":"session","direction":"out","actorRole":"doctor","ts":"2025-03-06T15:00:00.000Z","source":"app","ref":"000000000000000000001009","payload":{"minutes":25,"status":"done"}}
+{"kind":"recording","direction":"out","actorRole":"system","ts":"2025-03-06T16:00:00.000Z","source":"app","ref":"00000000000000000000100a","payload":{"key":"demo/rec-001.mp4","fileType":"mp4","status":"ready"}}

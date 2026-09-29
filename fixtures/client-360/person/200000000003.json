@@ -1,0 +1,74 @@
+{
+  "key": "200000000003",
+  "name": "شخص تجريبي 03",
+  "country": "EG",
+  "gender": "أنثى",
+  "resolution": "wa-lead",
+  "arc": "new",
+  "lifecycle": "عميل محتمل",
+  "tags": [
+    "تخسيس"
+  ],
+  "consultingCount": 0,
+  "attByType": {},
+  "counts": {
+    "events": 3,
+    "recordings": 0,
+    "complaints": 0,
+    "payments": 0,
+    "sessions": 0,
+    "chatOut": 0,
+    "chatIn": 0
+  },
+  "desk": {
+    "unread": 1,
+    "openThreads": 1,
+    "aiActive": true,
+    "readyForSupport": false,
+    "owners": [
+      "الفريق ب"
+    ]
+  },
+  "milestones": {
+    "firstContact": "2025-03-05T10:00:00.000Z",
+    "firstPayment": null,
+    "firstSession": null
+  },
+  "consultings": [],
+  "events": [
+    {
+      "kind": "dm",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-05T10:00:00.000Z",
+      "source": "whatsapp",
+      "ref": "0000000000000000000030c9",
+      "payload": {
+        "text": "كام سعر الاستشارة؟"
+      }
+    },
+    {
+      "kind": "dm",
+      "direction": "out",
+      "actorRole": "support",
+      "ts": "2025-03-05T11:00:00.000Z",
+      "source": "whatsapp",
+      "ref": "0000000000000000000030ca",
+      "payload": {
+        "text": "الاستشارة الواحدة ٤٠٠ جنيه، تحبي نحجزلك؟"
+      }
+    },
+    {
+      "kind": "dm",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-07T11:00:00.000Z",
+      "source": "whatsapp",
+      "ref": "0000000000000000000030cb",
+      "payload": {
+        "text": "هفكر وأرد عليكم"
+      }
+    }
+  ],
+  "attachments": []
+}

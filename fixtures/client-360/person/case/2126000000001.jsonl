@@ -1,0 +1,6 @@
+{"kind":"account_created","direction":"in","actorRole":"system","ts":"2025-03-02T09:00:00.000Z","source":"app","ref":"000000000000000000009321","payload":{"via":"app"}}
+{"kind":"payment","direction":"in","actorRole":"system","ts":"2025-03-02T10:00:00.000Z","source":"app","ref":"000000000000000000009322","payload":{"amount":200,"currency":"USD","status":"paid","package":"باقة شهرية"}}
+{"kind":"consulting_created","direction":"in","actorRole":"system","ts":"2025-03-02T11:00:00.000Z","source":"app","ref":"000000000000000000009323","payload":{"consultingId":"c-009"}}
+{"kind":"session","direction":"out","actorRole":"doctor","ts":"2025-03-04T14:00:00.000Z","source":"app","ref":"000000000000000000009324","payload":{"minutes":35,"status":"done"}}
+{"kind":"push","direction":"out","actorRole":"system","ts":"2025-03-05T09:00:00.000Z","source":"app","ref":"000000000000000000009325","payload":{"title":"تذكير بالموعد القادم"}}
+{"kind":"sms","direction":"out","actorRole":"system","ts":"2025-03-05T10:00:00.000Z","source":"app","ref":"000000000000000000009326","payload":{"text":"موعدك غداً الساعة ٥ مساءً"}}

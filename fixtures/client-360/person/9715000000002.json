@@ -1,0 +1,115 @@
+{
+  "key": "9715000000002",
+  "name": "شخص تجريبي 08",
+  "country": "AE",
+  "gender": "ذكر",
+  "resolution": "app-only",
+  "arc": "new",
+  "lifecycle": "دفع وبدأ",
+  "tags": [
+    "سكر"
+  ],
+  "consultingCount": 1,
+  "attByType": {},
+  "counts": {
+    "events": 6,
+    "recordings": 0,
+    "complaints": 0,
+    "payments": 1,
+    "sessions": 0,
+    "chatOut": 0,
+    "chatIn": 3
+  },
+  "desk": {
+    "unread": 3,
+    "openThreads": 1,
+    "aiActive": false,
+    "readyForSupport": true,
+    "owners": []
+  },
+  "milestones": {
+    "firstContact": "2025-03-06T09:00:00.000Z",
+    "firstPayment": "2025-03-06T10:00:00.000Z",
+    "firstSession": null
+  },
+  "consultings": [
+    {
+      "id": "c-008",
+      "messages": 3,
+      "sessions": 0,
+      "recordings": 0
+    }
+  ],
+  "events": [
+    {
+      "kind": "account_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-06T09:00:00.000Z",
+      "source": "app",
+      "ref": "0000000000000000000082bd",
+      "payload": {
+        "via": "app"
+      }
+    },
+    {
+      "kind": "payment",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-06T10:00:00.000Z",
+      "source": "app",
+      "ref": "0000000000000000000082be",
+      "payload": {
+        "amount": 400,
+        "currency": "AED",
+        "status": "paid",
+        "package": "استشارة واحدة"
+      }
+    },
+    {
+      "kind": "consulting_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-06T11:00:00.000Z",
+      "source": "app",
+      "ref": "0000000000000000000082bf",
+      "payload": {
+        "consultingId": "c-008"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-07T10:00:00.000Z",
+      "source": "app",
+      "ref": "0000000000000000000082c0",
+      "payload": {
+        "text": "هل في رد؟"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-08T10:00:00.000Z",
+      "source": "app",
+      "ref": "0000000000000000000082c1",
+      "payload": {
+        "text": "لسه مستني الموعد"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-09T10:00:00.000Z",
+      "source": "app",
+      "ref": "0000000000000000000082c2",
+      "payload": {
+        "text": "رفضت العلاج لأنه ما حدش رد عليا"
+      }
+    }
+  ],
+  "attachments": []
+}

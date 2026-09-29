@@ -1,0 +1,2 @@
+{"kind":"dm","direction":"in","actorRole":"patient","ts":"2025-03-04T10:00:00.000Z","source":"whatsapp","ref":"00000000000000000000a385","payload":{"text":"أنا عندي سكر ومش عارف أبدأ منين"}}
+{"kind":"dm","direction":"out","actorRole":"support","ts":"2025-03-04T11:00:00.000Z","source":"whatsapp","ref":"00000000000000000000a386","payload":{"text":"أهلاً بحضرتك، هنرشحلك أنسب باقة"}}

@@ -1,0 +1,56 @@
+{
+  "key": "9665000000003",
+  "name": "شخص تجريبي 06",
+  "country": "SA",
+  "gender": "ذكر",
+  "resolution": "wa-lead",
+  "arc": "new",
+  "lifecycle": "عميل محتمل",
+  "tags": [
+    "ضغط"
+  ],
+  "consultingCount": 0,
+  "attByType": {},
+  "counts": {
+    "events": 1,
+    "recordings": 0,
+    "complaints": 0,
+    "payments": 0,
+    "sessions": 0,
+    "chatOut": 0,
+    "chatIn": 0
+  },
+  "desk": {
+    "unread": 1,
+    "openThreads": 1,
+    "aiActive": true,
+    "readyForSupport": false,
+    "owners": []
+  },
+  "milestones": {
+    "firstContact": "2025-03-08T10:00:00.000Z",
+    "firstPayment": null,
+    "firstSession": null
+  },
+  "consultings": [],
+  "events": [
+    {
+      "kind": "dm",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-08T10:00:00.000Z",
+      "source": "whatsapp",
+      "ref": "0000000000000000000061f5",
+      "payload": {
+        "text": "أنا مهتم بالبرنامج، ممكن صورة من الأسعار؟",
+        "contentType": "image",
+        "media": {
+          "fetchable": true,
+          "path": "demo/inbox-001.jpg",
+          "url": "https://example.invalid/media/inbox-001.jpg"
+        }
+      }
+    }
+  ],
+  "attachments": []
+}

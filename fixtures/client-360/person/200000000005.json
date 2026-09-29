@@ -1,0 +1,108 @@
+{
+  "key": "200000000005",
+  "name": "شخص تجريبي 11",
+  "country": "EG",
+  "gender": "أنثى",
+  "resolution": "bridged",
+  "arc": "new",
+  "lifecycle": "دفع وبدأ",
+  "tags": [
+    "تخسيس",
+    "سكر"
+  ],
+  "consultingCount": 1,
+  "attByType": {},
+  "counts": {
+    "events": 5,
+    "recordings": 0,
+    "complaints": 0,
+    "payments": 1,
+    "sessions": 1,
+    "chatOut": 0,
+    "chatIn": 1
+  },
+  "desk": {
+    "unread": 0,
+    "openThreads": 0,
+    "aiActive": false,
+    "readyForSupport": false,
+    "owners": [
+      "الفريق ب"
+    ]
+  },
+  "milestones": {
+    "firstContact": "2025-03-03T09:00:00.000Z",
+    "firstPayment": "2025-03-03T10:00:00.000Z",
+    "firstSession": "2025-03-05T14:00:00.000Z"
+  },
+  "consultings": [
+    {
+      "id": "c-011",
+      "messages": 1,
+      "sessions": 1,
+      "recordings": 0
+    }
+  ],
+  "events": [
+    {
+      "kind": "account_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-03T09:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000b3e9",
+      "payload": {
+        "via": "app"
+      }
+    },
+    {
+      "kind": "payment",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-03T10:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000b3ea",
+      "payload": {
+        "amount": 1200,
+        "currency": "EGP",
+        "status": "paid",
+        "package": "باقة شهرية"
+      }
+    },
+    {
+      "kind": "consulting_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-03T11:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000b3eb",
+      "payload": {
+        "consultingId": "c-011"
+      }
+    },
+    {
+      "kind": "session",
+      "direction": "out",
+      "actorRole": "doctor",
+      "ts": "2025-03-05T14:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000b3ec",
+      "payload": {
+        "minutes": 25,
+        "status": "done"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-06T11:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000b3ed",
+      "payload": {
+        "text": "شكراً دكتور، الخطة واضحة"
+      }
+    }
+  ],
+  "attachments": []
+}

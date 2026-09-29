@@ -1,0 +1,386 @@
+[
+  {
+    "key": "200000000001",
+    "name": "شخص تجريبي 01",
+    "country": "EG",
+    "gender": "أنثى",
+    "resolution": "bridged",
+    "arc": "returning",
+    "lifecycle": "مستمر",
+    "tags": [
+      "سكر"
+    ],
+    "consultingCount": 1,
+    "attByType": {
+      "image": 1
+    },
+    "counts": {
+      "events": 10,
+      "recordings": 1,
+      "complaints": 0,
+      "payments": 1,
+      "sessions": 1,
+      "chatOut": 1,
+      "chatIn": 1
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 0,
+      "aiActive": false,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق أ"
+      ]
+    }
+  },
+  {
+    "key": "200000000002",
+    "name": "شخص تجريبي 02",
+    "country": "EG",
+    "gender": "ذكر",
+    "resolution": "app-only",
+    "arc": "new",
+    "lifecycle": "دفع وبدأ",
+    "tags": [
+      "ضغط"
+    ],
+    "consultingCount": 1,
+    "attByType": {},
+    "counts": {
+      "events": 6,
+      "recordings": 0,
+      "complaints": 1,
+      "payments": 1,
+      "sessions": 0,
+      "chatOut": 0,
+      "chatIn": 2
+    },
+    "desk": {
+      "unread": 2,
+      "openThreads": 1,
+      "aiActive": false,
+      "readyForSupport": true,
+      "owners": []
+    }
+  },
+  {
+    "key": "200000000003",
+    "name": "شخص تجريبي 03",
+    "country": "EG",
+    "gender": "أنثى",
+    "resolution": "wa-lead",
+    "arc": "new",
+    "lifecycle": "عميل محتمل",
+    "tags": [
+      "تخسيس"
+    ],
+    "consultingCount": 0,
+    "attByType": {},
+    "counts": {
+      "events": 3,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 0,
+      "sessions": 0,
+      "chatOut": 0,
+      "chatIn": 0
+    },
+    "desk": {
+      "unread": 1,
+      "openThreads": 1,
+      "aiActive": true,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق ب"
+      ]
+    }
+  },
+  {
+    "key": "9665000000001",
+    "name": "شخص تجريبي 04",
+    "country": "SA",
+    "gender": "ذكر",
+    "resolution": "bridged",
+    "arc": "returning",
+    "lifecycle": "مستمر",
+    "tags": [
+      "سكر",
+      "ضغط"
+    ],
+    "consultingCount": 1,
+    "attByType": {
+      "pdf": 1
+    },
+    "counts": {
+      "events": 6,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 1,
+      "sessions": 1,
+      "chatOut": 1,
+      "chatIn": 1
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 0,
+      "aiActive": false,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق أ"
+      ]
+    }
+  },
+  {
+    "key": "9665000000002",
+    "name": "شخص تجريبي 05",
+    "country": "SA",
+    "gender": "أنثى",
+    "resolution": "app-only",
+    "arc": "new",
+    "lifecycle": "انقطع",
+    "tags": [
+      "حمل"
+    ],
+    "consultingCount": 1,
+    "attByType": {},
+    "counts": {
+      "events": 6,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 1,
+      "sessions": 0,
+      "chatOut": 1,
+      "chatIn": 1
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 0,
+      "aiActive": false,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق ب"
+      ]
+    }
+  },
+  {
+    "key": "9665000000003",
+    "name": "شخص تجريبي 06",
+    "country": "SA",
+    "gender": "ذكر",
+    "resolution": "wa-lead",
+    "arc": "new",
+    "lifecycle": "عميل محتمل",
+    "tags": [
+      "ضغط"
+    ],
+    "consultingCount": 0,
+    "attByType": {},
+    "counts": {
+      "events": 1,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 0,
+      "sessions": 0,
+      "chatOut": 0,
+      "chatIn": 0
+    },
+    "desk": {
+      "unread": 1,
+      "openThreads": 1,
+      "aiActive": true,
+      "readyForSupport": false,
+      "owners": []
+    }
+  },
+  {
+    "key": "9715000000001",
+    "name": "شخص تجريبي 07",
+    "country": "AE",
+    "gender": "أنثى",
+    "resolution": "bridged",
+    "arc": "returning",
+    "lifecycle": "مستمر",
+    "tags": [
+      "تخسيس"
+    ],
+    "consultingCount": 1,
+    "attByType": {},
+    "counts": {
+      "events": 7,
+      "recordings": 1,
+      "complaints": 0,
+      "payments": 1,
+      "sessions": 1,
+      "chatOut": 1,
+      "chatIn": 1
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 0,
+      "aiActive": false,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق أ"
+      ]
+    }
+  },
+  {
+    "key": "9715000000002",
+    "name": "شخص تجريبي 08",
+    "country": "AE",
+    "gender": "ذكر",
+    "resolution": "app-only",
+    "arc": "new",
+    "lifecycle": "دفع وبدأ",
+    "tags": [
+      "سكر"
+    ],
+    "consultingCount": 1,
+    "attByType": {},
+    "counts": {
+      "events": 6,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 1,
+      "sessions": 0,
+      "chatOut": 0,
+      "chatIn": 3
+    },
+    "desk": {
+      "unread": 3,
+      "openThreads": 1,
+      "aiActive": false,
+      "readyForSupport": true,
+      "owners": []
+    }
+  },
+  {
+    "key": "2126000000001",
+    "name": "شخص تجريبي 09",
+    "country": "MA",
+    "gender": "أنثى",
+    "resolution": "bridged",
+    "arc": "returning",
+    "lifecycle": "مستمر",
+    "tags": [
+      "حمل"
+    ],
+    "consultingCount": 1,
+    "attByType": {},
+    "counts": {
+      "events": 6,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 1,
+      "sessions": 1,
+      "chatOut": 0,
+      "chatIn": 0
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 0,
+      "aiActive": false,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق ب"
+      ]
+    }
+  },
+  {
+    "key": "200000000004",
+    "name": "شخص تجريبي 10",
+    "country": "EG",
+    "gender": "ذكر",
+    "resolution": "wa-lead",
+    "arc": "new",
+    "lifecycle": "عميل محتمل",
+    "tags": [
+      "سكر"
+    ],
+    "consultingCount": 0,
+    "attByType": {},
+    "counts": {
+      "events": 2,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 0,
+      "sessions": 0,
+      "chatOut": 0,
+      "chatIn": 0
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 0,
+      "aiActive": false,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق أ"
+      ]
+    }
+  },
+  {
+    "key": "200000000005",
+    "name": "شخص تجريبي 11",
+    "country": "EG",
+    "gender": "أنثى",
+    "resolution": "bridged",
+    "arc": "new",
+    "lifecycle": "دفع وبدأ",
+    "tags": [
+      "تخسيس",
+      "سكر"
+    ],
+    "consultingCount": 1,
+    "attByType": {},
+    "counts": {
+      "events": 5,
+      "recordings": 0,
+      "complaints": 0,
+      "payments": 1,
+      "sessions": 1,
+      "chatOut": 0,
+      "chatIn": 1
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 0,
+      "aiActive": false,
+      "readyForSupport": false,
+      "owners": [
+        "الفريق ب"
+      ]
+    }
+  },
+  {
+    "key": "9665000000004",
+    "name": "شخص تجريبي 12",
+    "country": "SA",
+    "gender": "أنثى",
+    "resolution": "bridged",
+    "arc": "returning",
+    "lifecycle": "مستمر",
+    "tags": [
+      "ضغط"
+    ],
+    "consultingCount": 1,
+    "attByType": {},
+    "counts": {
+      "events": 5,
+      "recordings": 0,
+      "complaints": 1,
+      "payments": 1,
+      "sessions": 0,
+      "chatOut": 1,
+      "chatIn": 0
+    },
+    "desk": {
+      "unread": 0,
+      "openThreads": 1,
+      "aiActive": false,
+      "readyForSupport": true,
+      "owners": [
+        "الفريق أ"
+      ]
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{"kind":"account_created","direction":"in","actorRole":"system","ts":"2025-03-01T09:00:00.000Z","source":"app","ref":"00000000000000000000c44d","payload":{"via":"app"}}
+{"kind":"payment","direction":"in","actorRole":"system","ts":"2025-03-01T10:00:00.000Z","source":"app","ref":"00000000000000000000c44e","payload":{"amount":350,"currency":"SAR","status":"paid","package":"باقة شهرية"}}
+{"kind":"consulting_created","direction":"in","actorRole":"system","ts":"2025-03-01T11:00:00.000Z","source":"app","ref":"00000000000000000000c44f","payload":{"consultingId":"c-012"}}
+{"kind":"complaint","direction":"in","actorRole":"patient","ts":"2025-03-06T12:00:00.000Z","source":"app","ref":"00000000000000000000c450","payload":{"title":"مشكلة في التطبيق","body":"الرسالة الصوتية ما بتتبعتش"}}
+{"kind":"chat","direction":"out","actorRole":"support","ts":"2025-03-06T13:00:00.000Z","source":"app","ref":"00000000000000000000c451","payload":{"text":"شكراً على الملاحظة، بنراجعها حالاً"}}

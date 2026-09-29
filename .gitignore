@@ -1,0 +1,7 @@
+node_modules/
+# Real data never lives in this repo. Point the servers at it with the env vars in the README.
+/data/
+/out/
+*.local
+.env
+.env.*

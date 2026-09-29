@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "sehawafeya-360": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/sehawafeya-mcp/servers/client-360/server.mjs"],
+      "env": {
+        "SEHAWAFEYA_360_DATA": "/ABSOLUTE/PATH/TO/your/client-360-data"
+      }
+    },
+    "sehawafeya-social": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/sehawafeya-mcp/servers/content/server.mjs"],
+      "env": {
+        "SEHAWAFEYA_CONTENT_DATA": "/ABSOLUTE/PATH/TO/your/content-data"
+      }
+    }
+  }
+}

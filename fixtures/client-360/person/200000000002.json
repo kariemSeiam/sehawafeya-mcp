@@ -1,0 +1,116 @@
+{
+  "key": "200000000002",
+  "name": "شخص تجريبي 02",
+  "country": "EG",
+  "gender": "ذكر",
+  "resolution": "app-only",
+  "arc": "new",
+  "lifecycle": "دفع وبدأ",
+  "tags": [
+    "ضغط"
+  ],
+  "consultingCount": 1,
+  "attByType": {},
+  "counts": {
+    "events": 6,
+    "recordings": 0,
+    "complaints": 1,
+    "payments": 1,
+    "sessions": 0,
+    "chatOut": 0,
+    "chatIn": 2
+  },
+  "desk": {
+    "unread": 2,
+    "openThreads": 1,
+    "aiActive": false,
+    "readyForSupport": true,
+    "owners": []
+  },
+  "milestones": {
+    "firstContact": "2025-03-02T09:00:00.000Z",
+    "firstPayment": "2025-03-02T11:00:00.000Z",
+    "firstSession": null
+  },
+  "consultings": [
+    {
+      "id": "c-002",
+      "messages": 2,
+      "sessions": 0,
+      "recordings": 0
+    }
+  ],
+  "events": [
+    {
+      "kind": "account_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-02T09:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000002065",
+      "payload": {
+        "via": "app"
+      }
+    },
+    {
+      "kind": "payment",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-02T11:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000002066",
+      "payload": {
+        "amount": 1200,
+        "currency": "EGP",
+        "status": "paid",
+        "package": "باقة شهرية"
+      }
+    },
+    {
+      "kind": "consulting_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-02T12:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000002067",
+      "payload": {
+        "consultingId": "c-002"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-03T10:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000002068",
+      "payload": {
+        "text": "دفعت من يومين ولسه محدش كلمني"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-04T10:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000002069",
+      "payload": {
+        "text": "ممكن حد يرد عليا؟"
+      }
+    },
+    {
+      "kind": "complaint",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-04T14:00:00.000Z",
+      "source": "app",
+      "ref": "00000000000000000000206a",
+      "payload": {
+        "title": "تأخر الرد",
+        "body": "دفعت ولم أحصل على موعد حتى الآن"
+      }
+    }
+  ],
+  "attachments": []
+}

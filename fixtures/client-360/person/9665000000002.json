@@ -1,0 +1,118 @@
+{
+  "key": "9665000000002",
+  "name": "شخص تجريبي 05",
+  "country": "SA",
+  "gender": "أنثى",
+  "resolution": "app-only",
+  "arc": "new",
+  "lifecycle": "انقطع",
+  "tags": [
+    "حمل"
+  ],
+  "consultingCount": 1,
+  "attByType": {},
+  "counts": {
+    "events": 6,
+    "recordings": 0,
+    "complaints": 0,
+    "payments": 1,
+    "sessions": 0,
+    "chatOut": 1,
+    "chatIn": 1
+  },
+  "desk": {
+    "unread": 0,
+    "openThreads": 0,
+    "aiActive": false,
+    "readyForSupport": false,
+    "owners": [
+      "الفريق ب"
+    ]
+  },
+  "milestones": {
+    "firstContact": "2025-03-03T09:00:00.000Z",
+    "firstPayment": "2025-03-03T10:00:00.000Z",
+    "firstSession": null
+  },
+  "consultings": [
+    {
+      "id": "c-005",
+      "messages": 2,
+      "sessions": 0,
+      "recordings": 0
+    }
+  ],
+  "events": [
+    {
+      "kind": "account_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-03T09:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000005191",
+      "payload": {
+        "via": "app"
+      }
+    },
+    {
+      "kind": "payment",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-03T10:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000005192",
+      "payload": {
+        "amount": 350,
+        "currency": "SAR",
+        "status": "paid",
+        "package": "استشارة واحدة"
+      }
+    },
+    {
+      "kind": "consulting_created",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-03T11:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000005193",
+      "payload": {
+        "consultingId": "c-005"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "in",
+      "actorRole": "patient",
+      "ts": "2025-03-04T10:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000005194",
+      "payload": {
+        "text": "وقفت الدوا من امبارح وحاسة بتحسن"
+      }
+    },
+    {
+      "kind": "chat",
+      "direction": "out",
+      "actorRole": "doctor",
+      "ts": "2025-03-04T15:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000005195",
+      "payload": {
+        "text": "من فضلك ما توقفيش أي دواء من غير ما نتكلم الأول"
+      }
+    },
+    {
+      "kind": "status_log",
+      "direction": "in",
+      "actorRole": "system",
+      "ts": "2025-03-10T09:00:00.000Z",
+      "source": "app",
+      "ref": "000000000000000000005196",
+      "payload": {
+        "from": "active",
+        "to": "inactive"
+      }
+    }
+  ],
+  "attachments": []
+}
